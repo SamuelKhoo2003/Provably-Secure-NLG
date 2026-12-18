@@ -2,6 +2,8 @@
 
 EIE Final Year Project 2026.
 
+[Read the final project report](samuel_final.pdf) for the methodology, experimental results, and conclusions.
+
 This repository studies poisoning certificates for partition-aggregated natural
 language generation. It contains:
 
